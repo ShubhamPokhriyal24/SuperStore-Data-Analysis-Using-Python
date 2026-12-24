@@ -1,4 +1,4 @@
-# SuperStore-Data-Analysis-Using-Python
+# SuperStore Data Analysis Using Python
 
 ## Project Overview
 
@@ -56,6 +56,7 @@ The dataset includes information about orders, customers, products, sales, profi
 
 ## Repository Structure
 
+```text
 SuperStore-Data-Analysis-Using-Python/
 │
 ├── Data/
@@ -72,6 +73,7 @@ SuperStore-Data-Analysis-Using-Python/
 │   └── 03_exploratory_data_analysis.ipynb
 │
 └── README.md
+```
 
 ## Key Learnings
 
